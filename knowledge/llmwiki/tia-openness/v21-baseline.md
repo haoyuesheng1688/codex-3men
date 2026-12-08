@@ -1,6 +1,6 @@
 # TIA Portal Openness V21 Baseline
 
-Updated: 2026-10-16 20:01:32 +00:00
+Updated: 2026-12-08 05:45:17 +00:00
 Keyword: TIA_OPN_V21
 
 ## Source
